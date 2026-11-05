@@ -1,7 +1,7 @@
 <p align="center"><img src="extension/icons/icon-128.png" width="72" height="72" alt=""></p>
 <h1 align="center">Signal Feed</h1>
 <p align="center">Your X and YouTube feeds, minus the bait. Ragebait, empty hype and engagement bait fold away before you scroll to them, each with the reason why.</p>
-<p align="center"><a href="https://github.com/harish-anumula/signal-feed/actions/workflows/ci.yml"><img src="https://github.com/harish-anumula/signal-feed/actions/workflows/ci.yml/badge.svg" alt="CI"></a> <a href="LICENSE"><img src="https://img.shields.io/badge/license-MIT-blue" alt="MIT license"></a> <a href="https://chromewebstore.google.com/detail/signal-feed/jhegfhdagnakdnpljfcglmpcghoamaid"><img src="https://img.shields.io/badge/Chrome_Web_Store-install-4285F4" alt="Chrome Web Store"></a></p>
+<p align="center"><a href="https://github.com/harish-anumula/signal-feed/actions/workflows/ci.yml"><img src="https://github.com/harish-anumula/signal-feed/actions/workflows/ci.yml/badge.svg" alt="CI"></a> <a href="LICENSE"><img src="https://img.shields.io/badge/license-MIT-blue" alt="MIT license"></a> <a href="https://chromewebstore.google.com/detail/signal-feed/jhegfhdagnakdnpljfcglmpcghoamaid"><img src="https://img.shields.io/badge/Chrome_Web_Store-install-4285F4" alt="Chrome Web Store"></a> <a href="https://doi.org/10.5281/zenodo.23980148"><img src="https://zenodo.org/badge/DOI/10.5281/zenodo.23980148.svg" alt="DOI"></a></p>
 
 <p align="center"><img src="docs/screenshots/feed.png" width="860" alt="An X feed in dark mode: three posts folded into slim 'Hidden' bars tagged Low effort, Low effort and Spammy promo, and a highlighted post about open-source RL infrastructure"></p>
 
@@ -117,7 +117,7 @@ Bug reports, wrong calls (a post hidden that shouldn't be, or the other way roun
 
 ## Citing
 
-If you use Signal Feed in research, a write-up or a product, please cite it. GitHub's **Cite this repository** button (from [CITATION.cff](CITATION.cff)) gives APA and BibTeX:
+If you use Signal Feed in research, a write-up or a product, please cite it. GitHub's **Cite this repository** button (from [CITATION.cff](CITATION.cff)) gives APA and BibTeX. Every release is archived on Zenodo under [10.5281/zenodo.23980148](https://doi.org/10.5281/zenodo.23980148), the DOI for all versions:
 
 ```bibtex
 @software{anumula_signalfeed_2026,
@@ -125,6 +125,7 @@ If you use Signal Feed in research, a write-up or a product, please cite it. Git
   title   = {Signal Feed: X and YouTube feeds, minus the bait},
   year    = {2026},
   version = {1.0.2},
+  doi     = {10.5281/zenodo.23980148},
   url     = {https://github.com/harish-anumula/signal-feed},
   license = {MIT}
 }

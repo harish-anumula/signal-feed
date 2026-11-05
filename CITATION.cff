@@ -10,6 +10,7 @@ authors:
 repository-code: "https://github.com/harish-anumula/signal-feed"
 url: "https://github.com/harish-anumula/signal-feed"
 license: MIT
+doi: "10.5281/zenodo.23980148"
 version: "1.0.2"
 date-released: 2026-10-31
 keywords:
